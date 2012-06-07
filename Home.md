@@ -43,7 +43,7 @@ In addition to your normal Rdio account, you will also need an Rdio API key. It 
 ## Install the Rdio XBMC Add-on
 
 1. Get the latest download from https://github.com/ampedandwired/rdio-xbmc/downloads and put it into a directory that is accessible from XBMC
-1. Go to "System > Settings > Add-ons > Install from zip fIle" and install the add-on from where you downloaded it in the previous step. There is a brief tutorial on [installing an add-on from a zip](http://wiki.xbmc.org/index.php?title=Add-ons#How_to_install_from_zip) on the XBMC wiki.
+1. In XBMC, go to "System > Settings > Add-ons > Install from zip fIle" and install the add-on from where you downloaded it in the previous step. There is a brief tutorial on [installing an add-on from a zip](http://wiki.xbmc.org/index.php?title=Add-ons#How_to_install_from_zip) on the XBMC wiki.
 1. Go to "Music > Add-ons" and you should see the Rdio add-on.
 
 ## Configure the Rdio XBMC Add-on
