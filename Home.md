@@ -6,7 +6,7 @@ Rdio for XBMC allows you to play your [Rdio](http://www.rdio.com) music collecti
 The addon is not available in any repositories yet, so for now it's a manual installation.
 
 ## Install RTMP 2.4
-This addon requires RTMP version 2.4, so you need to check your current version and upgrade if necessary
+This addon requires RTMP version 2.4. Ubuntu still ships with 2.3, and until recently so did XBMC Live, so you need to check your current version and upgrade if necessary
 
 ### Ubuntu (XBMC Live)
 Open a shell and run the following command:
