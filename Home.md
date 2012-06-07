@@ -6,9 +6,9 @@ Rdio for XBMC allows you to play your [Rdio](http://www.rdio.com) music collecti
 The addon is not available in any repositories yet, so for now it's a manual installation.
 
 ## Install RTMP 2.4
-This plugin requires RTMP version 2.4, so you need to check your current version and upgrade if necessary
+This addon requires RTMP version 2.4, so you need to check your current version and upgrade if necessary
 
-### Ubuntu
+### Ubuntu (XBMC Live)
 Open a shell and run the following command:
 
 `$ dpkg -s librtmp0 | grep -i version`
@@ -51,4 +51,9 @@ In addition to your normal Rdio account, you will also need an Rdio API key. It 
 1. After saving your settings, choose "Login" from the add-on menu. After 15 seconds or so you should see menus allowing you to browse your Rdio music collection.
 
 # Problems?
-This add-on is still pre-release so there's bound to be bugs and other issues. If you're having problems installing or using the add-on, post a question on the [XBMC forum thread for this addon](http://forum.xbmc.org/showthread.php?tid=78526) or raise a bug in the [github issue tracker](https://github.com/ampedandwired/rdio-xbmc/issues).
+This add-on is still pre-release so there's bound to be bugs and other issues. If you're having problems installing or using the add-on, post a question on the [XBMC forum thread for this addon](http://forum.xbmc.org/showthread.php?tid=78526).
+
+If you think you've found a bug, raise an issue in the [github issue tracker](https://github.com/ampedandwired/rdio-xbmc/issues).
+
+# Credits
+Thanks to [Peter Griess](https://github.com/pgriess) for [deciphering the undocumented Rdio flash API](http://blog.std.in/2011/12/18/how-to-stream-mp3-audio-from-rdio).
