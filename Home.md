@@ -35,7 +35,7 @@ First off, if you don't already have a normal Rdio account, [go sign up now](htt
 In addition to your normal Rdio account, you will also need an Rdio API key. It only takes a few minutes to get one and it's free. Here's how you get one:
 
 1. [Register for an Rdio API account](http://developer.rdio.com/member/register)
-1. Check your email click the link in the confirmation email to confirm your account
+1. Check your email and click the link in the confirmation email to confirm your account
 1. In the page that pops up after confirming, click the "Apply for access to use the API" link. This will bring up the "Rdio Application Registration" form.
 1. In the "Rdio Application Registration" form, enter "rdio-xbmc" for "Name of your application". Make sure "Issue a new key for rdio API" is checked, agree to the terms of service, then click "Register Application"
 1. The next page will show your API "Key" and "Shared Secret". Make a note of these - you'll need them later.
