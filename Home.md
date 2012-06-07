@@ -47,8 +47,8 @@ In addition to your normal Rdio account, you will also need an Rdio API key. It 
 1. Go to "Music > Add-ons" and you should see the Rdio add-on.
 
 ## Configure the Rdio XBMC Add-on
-1. Enter the Rdio add-on and choose "Settings". Enter your Rdio username/password and the Rdio "API Key" and API "Shared Secret" that you obtained earlier.
-1. After saving your settings, choose "Login" from the add-on menu. After 15 seconds or so you should see menus allowing you to browse your Rdio music collection.
+1. Open the Rdio add-on and choose "Settings". Enter your Rdio username/password and the Rdio "API Key" and API "Shared Secret" that you obtained earlier.
+1. After saving your settings, choose "Login" from the add-on menu. After 15 seconds or so you should see menus allowing you to browse and play your Rdio music collection.
 
 # Problems?
 This add-on is still pre-release so there's bound to be bugs and other issues. If you're having problems installing or using the add-on, post a question on the [XBMC forum thread for this addon](http://forum.xbmc.org/showthread.php?tid=78526).
