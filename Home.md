@@ -3,7 +3,6 @@ Rdio for XBMC allows you to play your [Rdio](http://www.rdio.com) music collecti
 **Note: This addon is not yet general release. If you're not comfortable messing around with XBMC internals it's probably best to wait for the official release.**
 
 # Installation
-The addon is not available in any repositories yet, so for now it's a manual installation.
 
 ## Install RTMP 2.4
 This addon requires RTMP version 2.4. Ubuntu still ships with 2.3, and until recently so did XBMC Live, so you need to check your current version and upgrade if necessary.
@@ -41,6 +40,7 @@ In addition to your normal Rdio account, you will also need an Rdio API key. It 
 1. The next page will show your API "Key" and "Shared Secret". Make a note of these - you'll need them later.
 
 ## Install the Rdio XBMC Add-on
+The addon is not available in any repositories yet, so for now it's a manual installation.
 
 1. Get the latest download from https://github.com/ampedandwired/rdio-xbmc/downloads and put it into a directory that is accessible from XBMC
 1. In XBMC, go to "System > Settings > Add-ons > Install from zip fIle" and install the add-on from where you downloaded it in the previous step. There is a brief tutorial on [installing an add-on from a zip](http://wiki.xbmc.org/index.php?title=Add-ons#How_to_install_from_zip) on the XBMC wiki.
