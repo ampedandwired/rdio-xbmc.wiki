@@ -1,11 +1,37 @@
 Rdio for XBMC allows you to play your [Rdio](http://www.rdio.com) music collection through the [XBMC](http://xbmc.org) media centre.
 
-**Note: This addon is not yet general release. If you're not comfortable messing around with XBMC internals it's probably best to wait for the official release.**
-
 # Installation
 
-## Install RTMP 2.4
-This addon requires RTMP version 2.4. Ubuntu still ships with 2.3, and until recently so did XBMC Live, so you need to check your current version and upgrade if necessary.
+## Get an Rdio API Key
+First off, if you don't already have a normal Rdio account, [go sign up now](http://www.rdio.com/signup/).
+
+In addition to your normal Rdio account, you will also need an Rdio API key. It only takes a few minutes to get one and it's free. Here's how you get one:
+
+1. [Register for an Rdio API account](http://developer.rdio.com/member/register)
+1. Check your email and click the link in the confirmation email to confirm your account
+1. In the page that pops up after confirming, click the "Apply for access to use the API" link. This will bring up the "Rdio Application Registration" form.
+1. In the "Rdio Application Registration" form, enter "rdio-xbmc" for "Name of your application". Make sure "Issue a new key for rdio API" is checked, agree to the terms of service, then click "Register Application"
+1. The next page will show your API "Key" and "Shared Secret". Make a note of these - you'll need them later.
+
+## Install the Rdio XBMC Add-on
+The Rdio add-on is available from [ampedandwired dd-on repository](https://github.com/ampedandwired/ampedandwired-xbmc-repo).
+
+The easiest way to add this repository to your XBMC installation is to use the [XBMC Repositories Installer](http://passion-xbmc.org/addons/?Page=View&ID=plugin.program.repo.installer) (have a look at [this video](http://www.youtube.com/watch?v=uWSKq8d4I2A) if you're not familiar with installing and using the Repositories Installer). Once you have added the ampedandwired add-on repository, you should be able to install the addon from the usual "Music > Add-ons > Get more..." menu.
+
+If you'd prefer to add the repository manually, you can download and install from the [latest ampedandwired repository zip](https://github.com/ampedandwired/ampedandwired-xbmc-repo/tree/master/repo/repository.ampedandwired).
+
+## Configure the Rdio XBMC Add-on
+1. Open the Rdio add-on and choose "Settings". Enter your Rdio username/password and the Rdio "API Key" and API "Shared Secret" that you obtained earlier.
+1. After saving your settings, choose "Login" from the add-on menu. After 15 seconds or so you should see menus allowing you to browse and play your Rdio music collection.
+
+# Troubleshooting
+
+If you're having problems installing or using the add-on, first have a look through some of the troubleshooting sections below. If you're still having problems, post a question on the [XBMC forum thread for this addon](http://forum.xbmc.org/showthread.php?tid=78526).
+
+If you think you've found a bug or if you have a feature request, raise an issue in the [github issue tracker](https://github.com/ampedandwired/rdio-xbmc/issues).
+
+## Playback not working
+The most likely cause is that your XBMC installation is using an old version of RTMP. This addon requires at least RTMP version 2.4. Ubuntu still ships with 2.3, and until recently so did XBMC Live, so you need to check your current version and upgrade if necessary.
 
 ### Ubuntu (XBMC Live)
 Open a shell and run the following command:
@@ -25,35 +51,19 @@ $ sudo apt-get install librtmp0=$RTMP_VERSION rtmpdump=$RTMP_VERSION
 
 Once you're done check the version by running `$ dpkg -s librtmp0 | grep -i version` again. You should see  version that looks something like `2.4~20110711.gitc28f1bab-1ubuntu0~ppa1~oneiric1`.
 
+### Apple TV
+Download [this librtmp](http://www.mediafire.com/?n18xpqqkgrwzggm) somewhere where your XBMC installation can see it.
+
+Use Cyberduck or PuTTy, and connect to your XBMC device.
+
+Navigate to /private/var/stash/Applications.m7LFCH/XBMC.app/Frameworks (Note that depending on your device and firmware version, your Applications folder may be labeled slightly differently)
+
+Copy the librtmp.0.dylib file you downloaded above, to the Frameworks folder. Overwrite the current one (you may want to make a backup just in case).
+
+Completely reboot the device.
+
 ### Windows
 The install process for XBMC RTMP 2.4 on Windows is still to be tested. In the meantime there are a few threads about it on the web if you go googling.
-
-## Get an Rdio API Key
-First off, if you don't already have a normal Rdio account, [go sign up now](http://www.rdio.com/signup/).
-
-In addition to your normal Rdio account, you will also need an Rdio API key. It only takes a few minutes to get one and it's free. Here's how you get one:
-
-1. [Register for an Rdio API account](http://developer.rdio.com/member/register)
-1. Check your email and click the link in the confirmation email to confirm your account
-1. In the page that pops up after confirming, click the "Apply for access to use the API" link. This will bring up the "Rdio Application Registration" form.
-1. In the "Rdio Application Registration" form, enter "rdio-xbmc" for "Name of your application". Make sure "Issue a new key for rdio API" is checked, agree to the terms of service, then click "Register Application"
-1. The next page will show your API "Key" and "Shared Secret". Make a note of these - you'll need them later.
-
-## Install the Rdio XBMC Add-on
-The addon is not available in any repositories yet, so for now it's a manual installation.
-
-1. Get the latest download from https://github.com/ampedandwired/rdio-xbmc/downloads and put it into a directory that is accessible from XBMC
-1. In XBMC, go to "System > Settings > Add-ons > Install from zip fIle" and install the add-on from where you downloaded it in the previous step. There is a brief tutorial on [installing an add-on from a zip](http://wiki.xbmc.org/index.php?title=Add-ons#How_to_install_from_zip) on the XBMC wiki.
-1. Go to "Music > Add-ons" and you should see the Rdio add-on.
-
-## Configure the Rdio XBMC Add-on
-1. Open the Rdio add-on and choose "Settings". Enter your Rdio username/password and the Rdio "API Key" and API "Shared Secret" that you obtained earlier.
-1. After saving your settings, choose "Login" from the add-on menu. After 15 seconds or so you should see menus allowing you to browse and play your Rdio music collection.
-
-# Problems?
-This add-on is still pre-release so there's bound to be bugs and other issues. If you're having problems installing or using the add-on, post a question on the [XBMC forum thread for this addon](http://forum.xbmc.org/showthread.php?tid=78526).
-
-If you think you've found a bug, raise an issue in the [github issue tracker](https://github.com/ampedandwired/rdio-xbmc/issues).
 
 # Credits
 Thanks to [Peter Griess](https://github.com/pgriess) for [deciphering the undocumented Rdio flash API](http://blog.std.in/2011/12/18/how-to-stream-mp3-audio-from-rdio).
