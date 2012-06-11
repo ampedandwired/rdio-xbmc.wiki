@@ -2,6 +2,8 @@ Rdio for XBMC allows you to play your [Rdio](http://www.rdio.com) music collecti
 
 # Installation
 
+*Note: This plugin has only been tested on XBMC 11.0 Eden and up. Versions prior to this are not supported.*
+
 ## Get an Rdio API Key
 First off, if you don't already have a normal Rdio account, [go sign up now](http://www.rdio.com/signup/).
 
