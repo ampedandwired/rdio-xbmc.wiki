@@ -30,7 +30,11 @@ If you'd prefer to add the repository manually, you can download and install fro
 
 If you're having problems installing or using the add-on, first have a look through some of the troubleshooting sections below. If you're still having problems, post a question on the [XBMC forum thread for this addon](http://forum.xbmc.org/showthread.php?tid=78526).
 
-If you think you've found a bug or if you have a feature request, raise an issue in the [github issue tracker](https://github.com/ampedandwired/rdio-xbmc/issues).
+If you think you've found a bug or if you have a feature request, raise an issue in the [github issue tracker](https://github.com/ampedandwired/rdio-xbmc/issues). When reporting a bug make sure that you include the following with your bug report:
+* A [debug log](http://wiki.xbmc.org/index.php?title=Log_file)
+* A description of how to reproduce the bug
+* Your XBMC version
+* Your platform (XBOX/Linux/Windows/Mac/ATV)
 
 ## Playback not working
 The most likely cause is that your XBMC installation is using an old version of RTMP. This addon requires at least RTMP version 2.4. Ubuntu still ships with 2.3, and until recently so did XBMC Live, so you need to check your current version and upgrade if necessary.
