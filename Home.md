@@ -14,9 +14,9 @@ In addition to your normal Rdio account, you will also need an Rdio API key. It 
 1. The next page will show your API "Key" and "Shared Secret". Make a note of these - you'll need them later.
 
 ## Install the Rdio XBMC Add-on
-The Rdio add-on is available from [ampedandwired dd-on repository](https://github.com/ampedandwired/ampedandwired-xbmc-repo).
+The Rdio add-on is available from [ampedandwired add-on repository](https://github.com/ampedandwired/ampedandwired-xbmc-repo).
 
-The easiest way to add this repository to your XBMC installation is to use the [XBMC Repositories Installer](http://passion-xbmc.org/addons/?Page=View&ID=plugin.program.repo.installer) (have a look at [this video](http://www.youtube.com/watch?v=uWSKq8d4I2A) if you're not familiar with installing and using the Repositories Installer). Once you have added the ampedandwired add-on repository, you should be able to install the addon from the usual "Music > Add-ons > Get more..." menu.
+The easiest way to add this repository to your XBMC installation is to use the [XBMC Repositories Installer](http://passion-xbmc.org/addons/?Page=View&ID=plugin.program.repo.installer) (have a look at [this video](http://www.youtube.com/watch?v=uWSKq8d4I2A) if you're not familiar with installing and using the Repositories Installer). Once you have added the ampedandwired add-on repository, you should be able to install the Rdio addon from the usual "Music > Add-ons > Get more..." menu.
 
 If you'd prefer to add the repository manually, you can download and install from the [latest ampedandwired repository zip](https://github.com/ampedandwired/ampedandwired-xbmc-repo/tree/master/repo/repository.ampedandwired).
 
