@@ -28,7 +28,7 @@ If you'd prefer to add the repository manually, you can install from the [latest
 
 # Troubleshooting
 
-If you're having problems installing or using the add-on, first have a look through some of the troubleshooting sections below. If you're still having problems, post a question on the [XBMC forum thread for this addon](http://forum.xbmc.org/showthread.php?tid=78526).
+If you're having problems installing or using the add-on, first have a look through some of the troubleshooting sections below. If you're still having problems, post a question on the [XBMC forum thread for this addon](http://forum.xbmc.org/showthread.php?tid=133714).
 
 If you think you've found a bug or if you have a feature request, raise an issue in the [github issue tracker](https://github.com/ampedandwired/rdio-xbmc/issues). When reporting a bug make sure that you include the following with your bug report:
 * A [debug log](http://wiki.xbmc.org/index.php?title=Log_file)
