@@ -71,5 +71,11 @@ Completely reboot the device.
 ### Windows
 The install process for XBMC RTMP 2.4 on Windows is still to be tested. In the meantime there are a few threads about it on the web if you go googling.
 
+# Support This Project
+I develop and support this plugin in my spare time. If you find it useful, please consider making a donation
+
+[![Click here to lend your support to Rdio XBMC and make a donation at www.pledgie.com](http://www.pledgie.com/campaigns/18296.png?skin_name=chrome "Make a donation")](http://www.pledgie.com/campaigns/18296)
+
+
 # Credits
 Thanks to [Peter Griess](https://github.com/pgriess) for [deciphering the undocumented Rdio flash API](http://blog.std.in/2011/12/18/how-to-stream-mp3-audio-from-rdio).
