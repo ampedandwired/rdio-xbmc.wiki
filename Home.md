@@ -82,7 +82,7 @@ There seems to be a bug with certain setups that causes the entered user ID's an
 
 ## Playback doesn't work on Frodo
 
-There is a known problem with playback on Frodo. It is possibly a bug with XBMC core, or within the plugin - yet to be determined. There is a bug report and a forum thread open about it, but not "proper" resolution as yet.
+There is a known problem with playback on Frodo. It is possibly a bug with XBMC core, or within the plugin - yet to be determined. There is a [bug report](http://trac.xbmc.org/ticket/13864) and a [forum thread](http://forum.xbmc.org/showthread.php?tid=149408) open about it, but not "proper" resolution as yet.
 
 There is, however, a workaround. Create a file `<xbmc_home>/userdata/playercorefactory.xml` with the following content:
 
