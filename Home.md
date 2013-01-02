@@ -71,11 +71,30 @@ Completely reboot the device.
 ### Windows
 The install process for XBMC RTMP 2.4 on Windows is still to be tested. In the meantime there are a few threads about it on the web if you go googling.
 
-# Support This Project
-I develop and support this plugin in my spare time. If you find it useful, please consider making a donation
+## Authentication Fails
 
-[![Click here to lend your support to Rdio XBMC and make a donation at www.pledgie.com](http://www.pledgie.com/campaigns/18296.png?skin_name=chrome "Make a donation")](http://www.pledgie.com/campaigns/18296)
+There seems to be a bug with certain setups that causes the entered user ID's and passwords to be saved incorrectly in some situations. This is still under investigation, but in the meantime if you have problems with the plugin authenticating to Rdio, follow these steps:
 
+1. Firstly check, recheck and triple check the user ID's and passwords that you entered in the plugin
+2. Verify that your account isn't locked and that your credentials worked by logging in with them through the standard Rdio web interface
+3. Open the file `<xbmc_home>/userdata/addon_data/plugin.audio.rdio/settings.xml`. Check that the values in that file match your usernames and passwords. In particular, look for erroneous spaces before/after the "value" fields in this file.
+4. If all else fails [ask on the forum](http://forum.xbmc.org/showthread.php?tid=133714).
+
+## Playback doesn't work on Frodo
+
+There is a known problem with playback on Frodo. It is possibly a bug with XBMC core, or within the plugin - yet to be determined. There is a bug report and a forum thread open about it, but not "proper" resolution as yet.
+
+There is, however, a workaround. Create a file `<xbmc_home>/userdata/playercorefactory.xml` with the following content:
+
+```xml
+<playercorefactory>
+  <rules name="system rules">
+    <rule name="rtmpe" protocols="rtmpe" player="DVDPlayer" />
+  </rules>
+</playercorefactory>
+```
+
+Save this file, make sure the permissions are correct for XBMC to be able to read the file and restart XBMC.
 
 # Credits
-Thanks to [Peter Griess](https://github.com/pgriess) for [deciphering the undocumented Rdio flash API](http://blog.std.in/2011/12/18/how-to-stream-mp3-audio-from-rdio).
+Thanks to [Peter Griess](https://github.com/pgriess) for [deciphering the undocumented Rdio flash API](http://blog.std.in/2011/12/18/how-to-stream-mp3-audio-from-rdio) (note, Rdio have added extra security to this API, so the code in Peter's original blog post no longer works).
