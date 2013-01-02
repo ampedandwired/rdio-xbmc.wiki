@@ -73,7 +73,7 @@ The install process for XBMC RTMP 2.4 on Windows is still to be tested. In the m
 
 ## Authentication Fails
 
-There seems to be a bug with certain setups that causes the entered user ID's and passwords to be saved incorrectly in some situations. This is still under investigation, but in the meantime if you have problems with the plugin authenticating to Rdio, follow these steps:
+There seems to be a bug with certain setups that causes the entered user ID's and passwords to be saved incorrectly in some situations. This is still [under investigation](https://github.com/ampedandwired/rdio-xbmc/issues/1), but in the meantime if you have problems with the plugin authenticating to Rdio, follow these steps:
 
 1. Firstly check, recheck and triple check the user ID's and passwords that you entered in the plugin
 2. Verify that your account isn't locked and that your credentials worked by logging in with them through the standard Rdio web interface
