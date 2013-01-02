@@ -36,7 +36,7 @@ If you think you've found a bug or if you have a feature request, raise an issue
 * Your XBMC version
 * Your platform (XBOX/Linux/Windows/Mac/ATV)
 
-## Playback not working
+## Playback not working (Eden)
 The most likely cause is that your XBMC installation is using an old version of RTMP. This addon requires at least RTMP version 2.4. Ubuntu still ships with 2.3, and until recently so did XBMC Live, so you need to check your current version and upgrade if necessary.
 
 ### Ubuntu (XBMC Live)
@@ -80,7 +80,7 @@ There seems to be a bug with certain setups that causes the entered user ID's an
 3. Open the file `<xbmc_home>/userdata/addon_data/plugin.audio.rdio/settings.xml`. Check that the values in that file match your usernames and passwords. In particular, look for erroneous spaces before/after the "value" fields in this file.
 4. If all else fails [ask on the forum](http://forum.xbmc.org/showthread.php?tid=133714).
 
-## Playback doesn't work on Frodo
+## <a id="frodo-playback"></a>Playback doesn't work on Frodo
 
 There is a known problem with playback on Frodo. It is possibly a bug with XBMC core, or within the plugin - yet to be determined. There is a [bug report](http://trac.xbmc.org/ticket/13864) and a [forum thread](http://forum.xbmc.org/showthread.php?tid=149408) open about it, but not "proper" resolution as yet.
 
