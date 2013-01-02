@@ -48,7 +48,7 @@ This will print the version of the currently installed RTMP library. If the vers
 
 If you need to upgrade, the XBMC ppa has a handy pre-built version of RTMP 2.4. To install it, open a shell and run the following commands:
 
-```
+```shell
 $ sudo add-apt-repository ppa:team-xbmc
 $ sudo apt-get update
 $ RTMP_VERSION=`apt-cache madison rtmpdump | grep "team-xbmc" | grep "Packages" | cut -d '|' -f 2 | sed 's/ //g'`
