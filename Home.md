@@ -16,7 +16,7 @@ In addition to your normal Rdio account, you will also need an Rdio API key. It 
 1. The next page will show your API "Key" and "Shared Secret". Make a note of these - you'll need them later.
 
 ## Install the Rdio Kodi Add-on
-The Rdio Kodi plugin is in the process of being migrated to the official Kodi addon repository. Until this migration is complete, you can install the plugin manually from [this zip file](https://github.com/ampedandwired/rdio-xbmc/archive/v1.11.0.zip).
+The Rdio Kodi plugin is available through the [official Kodi addons repository](http://addons.xbmc.org/show/plugin.audio.rdio/). Install it through the Kodi UI as you would any other addon.
 
 ## Configure the Rdio Kodi Add-on
 1. Open the Rdio add-on and choose "Settings". Enter your Rdio username/password and the Rdio "API Key" and API "Shared Secret" that you obtained earlier.
