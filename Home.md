@@ -32,6 +32,11 @@ If you think you've found a bug or if you have a feature request, raise an issue
 * Your Kodi version
 * Your platform (XBOX/Linux/Windows/Mac/ATV)
 
+## OpenElec 5.0 Errors
+OpenElec 5.0 doesn't ship with a version of distutils which is required by the OAuth2 Python module that this plugin uses, and this causes the plugin to fail when logging in. It's not clear at the moment what the best fix is. As this is an OpenElec issue and not an issue with this plugin per se, it's probably best to seek help through OpenElec support channels. These links may be of assistance:
+* http://openelec.tv/forum/128-addons/74426-how-to-install-distutils-removed-in-5-0-required-for-flexget
+* http://discuss.flexget.com/t/how-to-install-flexget-on-openelec-5-0/751/6
+
 ## Playback not working
 One possible cause is that your Kodi installation is using an old version of RTMP. This addon requires at least RTMP version 2.4. Ubuntu still ships with 2.3, and until recently so did Kodi Live, so you need to check your current version and upgrade if necessary.
 
